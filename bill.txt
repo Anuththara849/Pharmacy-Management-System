@@ -1,0 +1,30 @@
+======= PHARMACY BILL =======
+Date: 
+
+ID         Name                 Price      Qty        Total     
+12         penadolm             100        10         1000      
+12         penadolm             25         10         250       
+12         penadolm             100        10         1000      
+12         penadolm             100        10         1000      
+12         penadolm             25         10         250       
+12         penadolm             25         25         625       
+12         penadolm             25         10         250       
+12         penadolm             25         10         250       
+12         penadolm             25         10         250       
+15         penadol              10         10         100       
+12         penadolm             25         10         250       
+12         penadolm             25         10         250       
+12         penadolm             25         12         300       
+12         penadolm             25         10         250       
+15         penadol              10         10         100       
+15         penadol              10         10         100       
+12         penadolm             25         10         250       
+12         penadolm             250        10         2500      
+12         penadolm             25         10         250       
+12         penadolm             25         10         250       
+12         penadolm             25         10         250       
+
+Total Cost: Rs. 250
+Payment: Rs. 1000
+Balance: Rs. 750
+=============================
